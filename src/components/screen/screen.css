@@ -1,0 +1,32 @@
+.screen{
+    flex: 1;
+    background: var(--bg-color-1);
+    padding: 20px;
+    overflow-y: scroll;
+}
+.screen p{
+    font-size: 1rem;
+    line-height: 1.875rem;
+    color: var(--text-color-1);
+    display: flex;
+    justify-content: flex-end;
+}
+.screen_history{
+    min-height: calc(100% - 85px);
+}
+.screen_expression{
+    overflow-x: scroll;
+    width: 100%;
+}
+.screen_expression p {
+    white-space: nowrap;
+    min-width: 100%;
+    width: fit-content;
+    font-weight: bold;
+    min-height: 30px;
+}
+.screen_result{
+    font-weight: bold;
+    font-size: 1.5rem !important;
+    min-height: 30px;
+}
